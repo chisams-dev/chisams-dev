@@ -1,6 +1,6 @@
 ## About Me
 
-I am a pragmatic and solution-oriented IT professional with over 5 years of expertise in **Software Development**, **IT Infrastructure Management**, and **Cloud Computing**. I am passionate about delivering efficient solutions and driving innovation through technology.
+I am a pragmatic and solution-oriented IT professional with over 6 years of expertise in **Software Development**, **IT Infrastructure Management**, and **Cloud Computing**. I am passionate about delivering efficient solutions and driving innovation through technology.
 
 ---
 
@@ -9,15 +9,19 @@ I am a pragmatic and solution-oriented IT professional with over 5 years of expe
 ### IT Infrastructure Management
 - Proficient in managing cloud services (Microsoft Azure, AWS, Oracle Cloud)
 - Advanced skills in Active Directory management
-- Expertise in network security and firewall configuration
-- Experience with virtualization technologies (VMware, Hyper-V)
-- Knowledge of disaster recovery and backup solutions
+- Expertise in network security and firewall configuration using Sophos and Fortinet Firewalls
+- OpenVpn Access server confgiuration
+- WireGuard Site-to-Site VPN tunnel configuration
+- Experience with virtualization technologies; VMware Esxi,Vsphere and VMware VCenter
+- Working knowledge of disaster recovery and backup solutions; cron jobs, VEEAM Baclup and Recovery 
 
 ### DevOps
 - Automation using Ansible
 - Source code management with Git
 - CI/CD implementation
 - Docker container orchestration
+- Observability and performance monitoring
+- Systems Architecture
 
 ### Software Development
 - Mobile/Web Application Development (Java, Kotlin, Dart, Flutter)
@@ -58,7 +62,8 @@ I am a pragmatic and solution-oriented IT professional with over 5 years of expe
 Actively involved in the development of a student loan management system.
 
 ### SmartCerv
-Developed a mobile application for cervical cancer information management.
+Part of a development team responsible for design and implementation of
+a mobile application for cervical cancer information management.
 
 ---
 
